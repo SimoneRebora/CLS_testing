@@ -3,18 +3,8 @@ layout: single
 title: Contents
 ---
 
-<div class="home-layout">
-
-<div class="home-image">
-
-![Portrait](/assets/images/book_cover.jpg)
-
-</div>
-
-<div class="home-content">
-
 Welcome to the accompanying website of my book:  
-Rebora, Simone. 2026. *Computational Literary Studies: Theory and Methods.* Routledge.
+**Rebora, Simone.** 2026. *Computational Literary Studies: Theory and Methods.* Routledge.
 
 More info on the book is available [here](https://www.routledge.com/Computational-Literary-Studies-Theory-and-Methods/Rebora/p/book/9781041059769).
 
@@ -32,7 +22,3 @@ To explore the website, just click on the chapter titles. Each page contains a s
 [7. Intertextuality and text reuse detection](TextReuse/)  
 [8. Artificial Intelligence and the challenge of interpretation](MLGenAI/)  
 [Conclusion](Conclusion/)  
-
-</div>
-
-</div>

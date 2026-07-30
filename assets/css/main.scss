@@ -8,37 +8,3 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-.home-layout {
-  display: flex;
-  align-items: flex-start;
-  gap: 3rem;
-}
-
-.home-image {
-  flex: 0 0 220px;
-  position: sticky;
-  top: 2rem;
-}
-
-.home-image img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.home-content {
-  flex: 1;
-  min-width: 0;
-}
-
-@media (max-width: 900px) {
-  .home-layout {
-    display: block;
-  }
-
-  .home-image {
-    position: static;
-    width: 200px;
-    margin: 0 auto 2rem;
-  }
-}
