@@ -1,8 +1,18 @@
 ---
-layout: single
+layout: home
 title: Contents
-author_profile: true
 ---
+
+<div class="home-left-image">
+  <img src="/assets/images/book_cover.jpg" alt="Book cover">
+</div>
+
+Welcome to the accompanying website of my book:  
+Rebora, Simone. 2026. *Computational Literary Studies: Theory and Methods.* Routledge.
+
+More info on the book is available [here](https://www.routledge.com/Computational-Literary-Studies-Theory-and-Methods/Rebora/p/book/9781041059769).
+
+To explore the website, just click on the chapter titles. Each page contains a synthetic list of tools and resources connected to the chapter's contents.
 
 ## Chapters
 

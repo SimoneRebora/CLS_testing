@@ -114,7 +114,7 @@ analytics:
 # Site Author
 author:
   name             : # "Computational Literary Studies: Theories and Methods"
-  avatar           : "/assets/images/book_cover.jpg"
+  avatar           : # "/assets/images/book_cover.jpg"
   bio              : # "I am an **amazing** person."
   location         : # "Somewhere"
   email            :
