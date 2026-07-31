@@ -7,9 +7,12 @@ sidebar:
   nav: "docs"
 toc: true
 toc_sticky: true
+classes: small-text-page
 ---
 
 *Last update: 21 July 2026.*  
+
+The introduction of the book focusses on the main concepts in computational literary studies and offers a brief history of the field. The accompanying page contains a list of main research and infrastructure projects.
 
 ## Computational Literary Studies Projects
 

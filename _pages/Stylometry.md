@@ -7,9 +7,12 @@ sidebar:
   nav: "docs"
 toc: true
 toc_sticky: true
+classes: small-text-page
 ---
 
 *Last update: 21 July 2026.*  
+
+The second chapter discusses the concept of style in stylistics and stylometry. The accompanying page contains a list of tools and resources in stylometry.
 
 ## Resources
 
