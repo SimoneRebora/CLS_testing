@@ -3,8 +3,10 @@ page_id: Introduction
 layout: single
 title: Introduction
 permalink: /Introduction/
-nav: false
-author_profile: true
+sidebar:
+  nav: "docs"
+toc: true
+toc_sticky: true
 ---
 
 *Last update: 21 July 2026.*  
@@ -15,7 +17,7 @@ author_profile: true
 
 A network of researchers jointly developing the resources and methods for the computational study of European literary history.  
 ***Funded by:*** European Commission  
-***Duration**:* 2017-2022  
+***Duration:*** 2017-2022  
 ***Link:*** [https://www.distant-reading.net/](https://www.distant-reading.net/)
 
 ### SPP (Schwerpunktprogramme) 2207 Computational Literary Studies

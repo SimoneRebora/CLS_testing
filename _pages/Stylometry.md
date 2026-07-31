@@ -3,8 +3,10 @@ page_id: Stylometry
 layout: single
 title: Stylometry tools and tutorials
 permalink: /Stylometry/
-nav: false
-author_profile: true
+sidebar:
+  nav: "docs"
+toc: true
+toc_sticky: true
 ---
 
 *Last update: 21 July 2026.*  
