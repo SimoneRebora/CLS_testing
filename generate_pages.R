@@ -86,7 +86,7 @@ classes: small-text-page
       cat("### ", subset_df$title[i], "\n\n", sep = "", file = my_write_file, append = T)
       cat(subset_df$description[i], "  \n", sep = "", file = my_write_file, append = T)
       cat("***[Link](", subset_df$link[i], ")***\n\n", sep = "", file = my_write_file, append = T)
-      cat("![Screenshot of ", subset_df$link[i], "](", subset_df$screenshot[i], ")\n\n", sep = "", file = my_write_file, append = T)
+      cat("![Screenshot of ", subset_df$title[i], "]({{ '", subset_df$screenshot[i], "' | relative_url }})\n\n", sep = "", file = my_write_file, append = T)
     }
   }
 
