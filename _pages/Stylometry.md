@@ -21,7 +21,7 @@ The second chapter discusses the concept of style in stylistics and stylometry. 
 A rich bibliography on stylometry. Quite big, might take a moment to load.  
 ***[Link](https://www.zotero.org/groups/643516/stylometry_bibliography/library)***
 
-![Screenshot of https://www.zotero.org/groups/643516/stylometry_bibliography/library](/assets/images/Stylometry_1.png)
+![Screenshot of Zotero bibliography]({{ '/assets/images/Stylometry_1.png' | relative_url }})
 
 ## Tools
 
