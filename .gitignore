@@ -31,3 +31,5 @@ codekit-config.json
 _asset_bundler_cache
 _site
 .Rproj.user
+_config.yml
+Gemfile
